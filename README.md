@@ -4,7 +4,7 @@
   <b>Computational biologist</b> · I separate what cells are present from what those cells are doing
 </p>
 
-<p align="center"><img src="https://img.shields.io/badge/Postdoc-CU%20Anschutz-CFB87C?style=flat-square" alt="Postdoc CU Anschutz"/> <img src="https://img.shields.io/badge/PhD-Cornell-B31B1B?style=flat-square" alt="PhD Cornell"/> <img src="https://img.shields.io/badge/MSc-Kiel%20University-6B3FA0?style=flat-square" alt="MSc Kiel University"/></p>
+<p align="center"><img src="https://img.shields.io/badge/Postdoc-CU%20Anschutz-CFB87C?style=flat-square" alt="Postdoc CU Anschutz"/> <img src="https://img.shields.io/badge/PhD-Cornell-B31B1B?style=flat-square" alt="PhD Cornell"/> <img src="https://img.shields.io/badge/MSc-Kiel%20University%2C%20Germany-6B3FA0?style=flat-square" alt="MSc Kiel University, Germany"/></p>
 
 <p align="center">
   <a href="https://scholar.google.com/citations?user=NTfuFd0AAAAJ&hl=en">Google Scholar</a> · <a href="https://www.linkedin.com/in/stephanie-tanis/">LinkedIn</a> · <a href="https://orcid.org/0000-0001-9741-3845">ORCID</a>
@@ -78,3 +78,7 @@ I bring the same approach to data outside biology, especially sports. For the NF
 ## Tools
 
 <p><img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white" alt="R"/> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/Snakemake-039475?style=flat-square&logo=snakemake&logoColor=white" alt="Snakemake"/> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/> <img src="https://img.shields.io/badge/BayesPrism-5E5E5E?style=flat-square" alt="BayesPrism"/> <img src="https://img.shields.io/badge/InstaPrism-5E5E5E?style=flat-square" alt="InstaPrism"/> <img src="https://img.shields.io/badge/CIBERSORTx-5E5E5E?style=flat-square" alt="CIBERSORTx"/> <img src="https://img.shields.io/badge/scRNA--seq-5E5E5E?style=flat-square" alt="scRNA--seq"/> <img src="https://img.shields.io/badge/GeoMx-5E5E5E?style=flat-square" alt="GeoMx"/> <img src="https://img.shields.io/badge/Visium%20HD-5E5E5E?style=flat-square" alt="Visium HD"/> <img src="https://img.shields.io/badge/Survival%20modeling-5E5E5E?style=flat-square" alt="Survival modeling"/></p>
+
+---
+
+<p align="center"><i>Happy to talk data in English or auf Deutsch.</i></p>
