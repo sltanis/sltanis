@@ -70,7 +70,7 @@ A new model to disrupt reproductive function in vivo and ex vivo. Presented at t
 
 **Also contributed to:** [Meiotic transcription and BRDT](https://doi.org/10.1038/s41467-023-37408-w), *Nature Communications* 2023 · [RNF212B and crossovers](https://doi.org/10.1073/pnas.2320995121), *PNAS* 2024 · [Crossover distribution across mouse strains](https://doi.org/10.1093/molbev/msag130), *Molecular Biology and Evolution* 2026 · [Argonautes and sex chromosome silencing](https://doi.org/10.1371/journal.pgen.1012217), *PLOS Genetics* 2026 · HORMAD1 and sex chromosome inactivation, submitted
 
-## Beyond biology · sports analytics
+## Sports analytics
 <sub>The same questions, asked of different data</sub>
 
 I bring the same approach to data outside biology, especially sports. For the NFL Big Data Bowl, I separated what players do in games from what Combine drills actually measure. For the Big Data Cup, I measured how difficult each shot is for a goalie using 3D tracking data. Write-ups are coming in 2027.
