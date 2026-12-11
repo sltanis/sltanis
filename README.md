@@ -81,4 +81,4 @@ I bring the same approach to data outside biology, especially sports. For the NF
 
 ---
 
-<p align="center"><i>Happy to talk data in English or auf Deutsch.</i></p>
+<p align="center"><i>Always happy to talk data, gerne auch auf Deutsch.</i></p>
