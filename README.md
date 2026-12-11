@@ -15,7 +15,7 @@
 In bulk tumor data, a difference between patients can reflect which cells are present or what those cells are doing, and standard validation checks can't tell the two apart. I build frameworks that separate them, then test whether the signals that remain hold up under the conditions clinical use would impose. Before that, my PhD at Cornell established meiosis as a reversible target for non-hormonal male contraception.
 
 ## Postdoc work
-<sub>University of Colorado Anschutz · 2025 to present · with Natalie Davidson</sub>
+<sub>University of Colorado Anschutz · 2025 to present · with Natalie Davidson, PhD</sub>
 
 <table>
 <tr>
@@ -43,7 +43,7 @@ Across nearly 1,000 tumors, cell type composition raises cross-modal agreement, 
 **Also contributed to:** [Commentary](https://doi.org/10.1038/s43588-026-01024-7) in *Nature Computational Science* (2026, first author)
 
 ## PhD work
-<sub>Cornell University · 2020 to 2025 · with Paula Cohen</sub>
+<sub>Cornell University · 2020 to 2025 · with Paula Cohen, PhD</sub>
 
 <table>
 <tr>
@@ -73,7 +73,28 @@ A new model to disrupt reproductive function in vivo and ex vivo. Presented at t
 ## Sports analytics
 <sub>The same questions, asked of different data</sub>
 
-I bring the same approach to data outside biology, especially sports. For the NFL Big Data Bowl, I separated what players do in games from what Combine drills actually measure. For the Big Data Cup, I measured how difficult each shot is for a goalie using 3D tracking data. Write-ups are coming in 2027.
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**RECIPE · NFL Big Data Bowl 2027**
+
+Separates what players do in games from what NFL Combine drills actually measure.
+
+<sub>Submitted · write-up coming in 2027</sub>
+
+</td>
+<td width="50%" valign="top">
+
+**PRICE · Big Data Cup 2027**
+
+Measures how difficult each shot is for a goalie, using 3D tracking data.
+
+<sub>In progress</sub>
+
+</td>
+</tr>
+</table>
 
 ## Tools
 
