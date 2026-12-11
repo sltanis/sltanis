@@ -1,46 +1,80 @@
-<h1 align="center">Stephanie Tanis</h1>
+<h1 align="center">Stephanie Tanis, PhD</h1>
 
 <p align="center">
-  <b>Computational biologist</b> · I figure out what is actually driving a signal in messy data
+  <b>Computational biologist</b> · I separate what cells are present from what those cells are doing
 </p>
 
+<p align="center"><img src="https://img.shields.io/badge/Postdoc-CU%20Anschutz-CFB87C?style=flat-square" alt="Postdoc CU Anschutz"/> <img src="https://img.shields.io/badge/PhD-Cornell-B31B1B?style=flat-square" alt="PhD Cornell"/> <img src="https://img.shields.io/badge/MSc-Kiel%20University-6B3FA0?style=flat-square" alt="MSc Kiel University"/></p>
+
 <p align="center">
-  <img src="https://img.shields.io/badge/CU%20Anschutz-Postdoc-CFB87C?style=flat-square" alt="CU Anschutz postdoc"/>
-  <img src="https://img.shields.io/badge/Denver-CO-2F4B7C?style=flat-square" alt="Denver, CO"/>
-  <a href="https://scholar.google.com/citations?user=NTfuFd0AAAAJ&hl=en"><img src="https://img.shields.io/badge/Google%20Scholar-Publications-4285F4?style=flat-square&logo=googlescholar&logoColor=white" alt="Google Scholar"/></a>
-  <a href="https://www.linkedin.com/in/stephanie-tanis/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://scholar.google.com/citations?user=NTfuFd0AAAAJ&hl=en">Google Scholar</a> · <a href="https://www.linkedin.com/in/stephanie-tanis/">LinkedIn</a> · <a href="https://orcid.org/0000-0001-9741-3845">ORCID</a>
 </p>
 
 ---
 
-### About me
+In bulk tumor data, a difference between patients can reflect which cells are present or what those cells are doing, and standard validation checks can't tell the two apart. I build frameworks that separate them, then test whether the signals that remain hold up under the conditions clinical use would impose. Before that, my PhD at Cornell established meiosis as a reversible target for non-hormonal male contraception.
 
-I build analyses that hold up and explain them clearly enough that people can act on them. As a postdoc at the University of Colorado Anschutz, I work on cancer genomics, cell type deconvolution and machine learning for gynecologic cancers.
+## Postdoc work
+<sub>University of Colorado Anschutz · 2025 to present · with Natalie Davidson</sub>
 
-### What I do
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- **Find the hidden driver.** Separate composition, confounding and batch effects from real signal, and design the test that tells them apart.
-- **Build models that travel.** Validate across cohorts and datasets, not just the one a model was trained on.
-- **Make it clear.** Turn complex analyses into clean figures and plain-language explanations.
+**HGSC subtypes are readouts of composition**
 
-### Selected work
+Ovarian cancer subtypes track which cells make up a tumor rather than the state of the cancer cells, and the consequence is prognostic.
 
-| Project | What it shows |
-|:--|:--|
-| [**HGSC composition subtypes**](https://github.com/NDavidsonLab/hgsc-composition-subtypes) | Ovarian cancer subtypes track which cells make up a tumor, not the cancer cells themselves |
-| **Deconvolution pipeline** | A reproducible Snakemake and Docker workflow for estimating cell type proportions from bulk RNA-seq |
+[bioRxiv](https://doi.org/10.64898/2026.04.16.719000)
 
-### Outside the lab
+</td>
+<td width="50%" valign="top">
 
-I like applying the same thinking to sports data, and I've built entries for the NFL Big Data Bowl and the Big Data Cup.
+**Composition inflates RNA and protein agreement**
 
-### Tools
+Across nearly 1,000 tumors, cell type composition raises cross-modal agreement, so concordance is not evidence that a signal is tumor-intrinsic.
 
-<p>
-  <img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white" alt="R"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"/>
-  <img src="https://img.shields.io/badge/Snakemake-039475?style=flat-square&logo=snakemake&logoColor=white" alt="Snakemake"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
-</p>
+<sub>Preprint coming soon</sub>
+
+</td>
+</tr>
+</table>
+
+**Also contributed to:** [Commentary](https://doi.org/10.1038/s43588-026-01024-7) in *Nature Computational Science* (2026, first author)
+
+## PhD work
+<sub>Cornell University · 2020 to 2025 · with Paula Cohen</sub>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**JQ1 and non-hormonal male contraception**
+
+Meiotic prophase I as a safe, reversible window for male contraception. *PNAS* 2026, co-first author.
+
+[Paper](https://doi.org/10.1073/pnas.2517498123) · [Code](https://github.com/sltanis/JQ1_testis_RNAseq) · [Press](https://news.cornell.edu/stories/2026/04/breakthrough-takes-big-step-toward-safe-reversible-male-contraception)
+
+</td>
+<td width="50%" valign="top">
+
+**A CRISPR/Cas13d mouse model**
+
+A new model to disrupt reproductive function in vivo and ex vivo. Presented at the Gordon Research Conference and SSR, 2024.
+
+<sub>Manuscript in preparation</sub>
+
+</td>
+</tr>
+</table>
+
+**Also contributed to:** Meiotic transcription and BRDT, *Nature Communications* 2023 · RNF212B and crossovers, *PNAS* 2024 · Crossover distribution across mouse strains, *Molecular Biology and Evolution* 2026 · Argonautes and sex chromosome silencing, *PLOS Genetics* 2026 · HORMAD1 and sex chromosome inactivation, submitted
+
+## Beyond biology · sports analytics
+<sub>The same questions, asked of different data</sub>
+
+I bring the same approach to data outside biology, especially sports. For the NFL Big Data Bowl, I separated what players do in games from what Combine drills actually measure. For the Big Data Cup, I measured how difficult each shot is for a goalie using 3D tracking data. Write-ups are coming in 2027.
+
+## Tools
+
+<p><img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white" alt="R"/> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/Snakemake-039475?style=flat-square&logo=snakemake&logoColor=white" alt="Snakemake"/> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/> <img src="https://img.shields.io/badge/BayesPrism-5E5E5E?style=flat-square" alt="BayesPrism"/> <img src="https://img.shields.io/badge/InstaPrism-5E5E5E?style=flat-square" alt="InstaPrism"/> <img src="https://img.shields.io/badge/CIBERSORTx-5E5E5E?style=flat-square" alt="CIBERSORTx"/> <img src="https://img.shields.io/badge/scRNA--seq-5E5E5E?style=flat-square" alt="scRNA--seq"/> <img src="https://img.shields.io/badge/GeoMx-5E5E5E?style=flat-square" alt="GeoMx"/> <img src="https://img.shields.io/badge/Visium%20HD-5E5E5E?style=flat-square" alt="Visium HD"/> <img src="https://img.shields.io/badge/Survival%20modeling-5E5E5E?style=flat-square" alt="Survival modeling"/></p>
