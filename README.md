@@ -25,7 +25,7 @@ In bulk tumor data, a difference between patients can reflect which cells are pr
 
 Ovarian cancer subtypes track which cells make up a tumor rather than the state of the cancer cells, and the consequence is prognostic.
 
-[bioRxiv](https://doi.org/10.64898/2026.04.16.719000)
+[bioRxiv](https://doi.org/10.64898/2026.04.16.719000) · [Code](https://github.com/NDavidsonLab/hgsc-composition-subtypes)
 
 </td>
 <td width="50%" valign="top">
