@@ -32,7 +32,7 @@ Ovarian cancer subtypes track which cells make up a tumor rather than the state 
 
 **Composition inflates RNA and protein agreement**
 
-Across nearly 1,000 tumors, cell type composition raises cross-modal agreement, so concordance is not evidence that a signal is tumor-intrinsic.
+Across 922 tumors, composition raises cross-modal agreement rather than blurring it. The agreement a gene reports is therefore an upper bound on its coupling inside cells, and the distance below it is cohort-specific, so it has to be measured in the data at hand rather than inherited.
 
 <sub>Preprint coming soon</sub>
 
